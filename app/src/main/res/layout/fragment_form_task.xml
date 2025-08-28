@@ -84,7 +84,7 @@
                     android:layout_width="88dp"
                     android:layout_height="wrap_content"
                     android:id="@+id/rbDoing"
-                    android:buttonTint="@color/black"
+                    android:buttonTint="@color/dark"
                     android:layout_weight="1"
                     android:text="@string/fazendo_radiobutton"
                     android:theme="@style/MyRadioButton"
@@ -94,7 +94,7 @@
                     android:layout_height="wrap_content"
                     android:id="@+id/rbDone"
                     android:layout_weight="1"
-                    android:buttonTint="@color/black"
+                    android:buttonTint="@color/dark"
                     android:text="@string/feita_radiobutton"
                     android:theme="@style/MyRadioButton"
                     android:textColor="@color/white"/>

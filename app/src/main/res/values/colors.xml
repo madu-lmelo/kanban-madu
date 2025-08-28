@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <color name="dark">#74012B</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="color_default">#03b6fc</color>
-    <color name="green">#4CAF50</color>
-    <color name="color_delete">#FF4C3B</color>
-    <color name="color_details">#04D5C1</color>
-    <color name="color_status_todo">#FF841A</color>
-    <color name="color_status_done">#04D5C1</color>
+    <color name="color_default">#FE8BB5</color>
+    <color name="elphaba">#5E9C51</color>
+    <color name="color_delete">#CF024D</color>
+    <color name="color_details">#74012B</color>
+    <color name="color_status_todo">#FF709C</color>
+    <color name="color_status_done">#6FAFC7</color>
 </resources>
