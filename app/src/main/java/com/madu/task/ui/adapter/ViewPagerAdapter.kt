@@ -1,4 +1,4 @@
-package com.eduardo.task.ui.adapter
+package com.madu.task.ui.adapter
 
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity

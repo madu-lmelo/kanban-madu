@@ -1,4 +1,4 @@
-package com.eduardo.task.ui.adapter
+package com.madu.task.ui.adapter
 
 import android.content.Context
 import android.view.LayoutInflater

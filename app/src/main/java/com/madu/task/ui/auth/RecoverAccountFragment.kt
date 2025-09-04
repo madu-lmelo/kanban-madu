@@ -1,4 +1,4 @@
-package com.eduardo.task.ui.auth
+package com.madu.task.ui.auth
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment

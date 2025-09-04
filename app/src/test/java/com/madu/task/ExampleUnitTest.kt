@@ -1,4 +1,4 @@
-package com.eduardo.task
+package com.madu.task
 
 import org.junit.Test
 

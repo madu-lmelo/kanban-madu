@@ -1,6 +1,7 @@
-package com.eduardo.task
+package com.madu.task
 
 import android.os.Bundle
+import androidx.activity.R
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat

@@ -1,4 +1,4 @@
-package com.eduardo.task.data.model
+package com.madu.task.data.model
 import android.os.Parcelable
 import kotlinx.android.parcel.Parcelize
 

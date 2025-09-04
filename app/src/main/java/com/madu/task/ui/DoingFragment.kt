@@ -1,4 +1,4 @@
-package com.eduardo.task.ui
+package com.madu.task.ui
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
@@ -11,12 +11,12 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.eduardo.task.R
 import com.eduardo.task.data.model.Status
 import com.eduardo.task.data.model.Task
-import com.eduardo.task.databinding.FragmentDoneBinding
+import com.eduardo.task.databinding.FragmentDoingBinding
 import com.eduardo.task.ui.adapter.TaskAdapter
 
-class DoneFragment : Fragment() {
+class DoingFragment : Fragment() {
 
-    private var _binding: FragmentDoneBinding? = null
+    private var _binding: FragmentDoingBinding? = null
     private val binding get() = _binding!!
 
     private lateinit var taskAdapter: TaskAdapter
@@ -26,7 +26,7 @@ class DoneFragment : Fragment() {
         container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View {
-        _binding = FragmentDoneBinding.inflate(inflater,container,false)
+        _binding = FragmentDoingBinding.inflate(inflater,container,false)
         return binding.root
     }
 
@@ -60,6 +60,9 @@ class DoneFragment : Fragment() {
             TaskAdapter.SELECT_DETAILS -> {
                 Toast.makeText(requireContext(), "Detalhes ${task.description}", Toast.LENGTH_SHORT).show()
             }
+            TaskAdapter.SELECT_NEXT -> {
+                Toast.makeText(requireContext(), "Próximo", Toast.LENGTH_SHORT).show()
+            }
             TaskAdapter.SELECT_BACK -> {
                 Toast.makeText(requireContext(), "Anterior", Toast.LENGTH_SHORT).show()
             }
@@ -67,16 +70,15 @@ class DoneFragment : Fragment() {
     }
 
     private fun getTask() = listOf(
-        Task("0", "1Criar nova tela do app", Status.DONE),
-        Task("1","2Validar informações na tela de login", Status.DONE),
-        Task("2","3Adicionar nova funcionalidade no app", Status.DONE),
-        Task("3", "4Salvar token localmente", Status.DONE),
-        Task("4","5Criar funcionalidade de logout no app", Status.DONE),
+        Task("0", "6Criar nova tela do app", Status.DOING),
+        Task("1","7Validar informações na tela de login", Status.DOING),
+        Task("2","8Adicionar nova funcionalidade no app", Status.DOING),
+        Task("3", "9Salvar token localmente", Status.DOING),
+        Task("4","10Criar funcionalidade de logout no app", Status.DOING),
     )
 
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null
     }
-
 }

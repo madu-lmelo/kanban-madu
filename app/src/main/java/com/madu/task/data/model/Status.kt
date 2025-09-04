@@ -1,4 +1,4 @@
-package com.eduardo.task.data.model
+package com.madu.task.data.model
 
 enum class Status {
     TODO,
